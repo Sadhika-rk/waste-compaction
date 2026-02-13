@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Smart Garbage Bin",
+    "slug": "smart-garbage-bin",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.smartgarbage.bin"
+    },
+    "android": {
+      "package": "com.smartgarbage.bin"
+    }
+  }
+}
